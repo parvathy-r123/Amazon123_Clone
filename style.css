@@ -1,0 +1,480 @@
+*{
+    margin:0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+.body{
+    background-color: white;
+}
+.nav-bar{
+    background-color: #131921;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.logo{
+    background-image: url("Amazon_logo.png");
+    width:115px;
+    height:45px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-top: 6px;
+}
+.border{
+    border: 1px solid transparent ;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.border:hover{
+    border: 1px solid white;
+}
+#deliver{
+    color:#cccccc;
+    font-size: 12px;
+    margin-top: 6px;
+    margin-left: 20px;
+}
+#india{
+    color:white;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+#iconmap{
+    color: white;
+    margin-bottom: 50px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+}
+.nav-location{
+    height: 45px;
+    margin-top: 8px;
+    align-items: center;
+}
+
+.nav-search{
+    display: flex;
+    background-color: #febd69;
+    height: 40px;
+    width: 750px;
+    border-radius: 5px;
+    display: flex;
+    margin-top: 10px;
+}
+.search{
+    background-color: #e6e6e6;
+    color:#666666;
+    width: 60px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+.nav-search input{
+    width: 100%;
+    border: none;
+}
+.search-icon{
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+}
+.nav-language{
+    width: auto;
+    display: flex;
+}
+.lang-select{
+    display:flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 9px;
+}
+.lang-selects{
+    background: transparent;
+    font-weight: bold;
+    border: 0;
+    color: white;
+}
+.lang-select img{
+    width:20px;
+    height: 15px;
+}
+.navbar-signin{
+    color: #fff;
+    margin-top: 10px;
+}
+span{
+     font-size: 0.7rem;
+}
+.seconds{
+    background: transparent;
+    font-weight: bold;
+    border: 0;
+    color: white;
+    margin-left: -5px;
+}
+#order{
+    font-size: 14px;
+    font-weight: bold;
+}
+.navbar-cart{
+    display: flex;
+    gap: 10px;
+    color: white;
+    font-size: 28px;
+    margin-top: 15px;
+}
+#cart{
+    padding: 1px;
+    margin-right: -10px;
+}
+.cart1{
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 15px;
+    padding-right: 15px;
+
+}
+.nav2-bar{
+    background-color: #232f3e;
+    width: 100%;
+    height: 39px;
+    color: white;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 14px;
+}
+.nav-bar-button{
+    background-color: #232f3e;
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    display: flex;
+    height: 34px;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 100;
+}
+.nav-bar-button:hover{
+    border: 1px solid white;
+    cursor: pointer;
+}
+#All{
+    margin-left: 13px;
+}
+.content{
+    background-image: url("hero.jpg");
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    cursor: pointer;
+}
+.hero-msg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    width: 97%;
+    margin-bottom: 106px;
+}
+.hero-msg a{
+    color: #007185;
+}
+.gradient{
+    width: 100%;
+    height: 500px;
+    background-image: linear-gradient(#d681ff 1px, #e3e6e6);
+    position: absolute;
+    z-index: -30;
+}
+.box{
+    background-color: white;
+    margin-left: 20px;
+    width: 338px;
+    margin-top: -89px;
+}
+.box-head{
+    font-family: "Amazon Ember", Arial, sans-serif;
+    padding: 20px;
+    font-size: 21px;
+}
+.box-img{
+    width: 298px;
+    padding: 10px;
+}
+.box-link{
+    text-decoration: none;
+    padding-left: 20px;
+    color: #3872ab;
+    font-size: 12px;
+}
+.box-link:hover{
+    color: #194b7c;
+}
+h2{
+    margin: 0px;
+}
+.one{
+    display: flex;  
+}
+.two{
+    background-color: white;
+    margin:10px;
+}
+.text-two{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 50px;
+    padding-left: 20px;
+    gap: 10px;
+}
+.box-head2{
+    font-family: "Amazon Ember", Arial, sans-serif;
+    padding: 20px;
+    font-size: 21px;
+    font-weight: bold;
+}
+.box-link2{
+    text-decoration: none;
+    font-size: smaller;
+    font-family: "Amazon Ember", Arial, sans-serif;
+    color: #2162a1;
+    margin-top: 5px;
+    padding-left: 5px;
+}
+.box-link2:hover{
+    color: #194b7c;
+}
+.image-two{
+    width: 1421px;
+}
+.recommendation{
+    margin-top: 20px;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+}
+.linerule{
+    font-weight: bolder;
+    padding-top: 50px;
+    border: 0px;
+    border-bottom: 1px solid #DDD;
+    margin: 0px;
+}
+.recomen-text{
+    padding-top: 56px;
+    font-weight: 700;
+    font-size: 24px;
+    font-family: "Amazon Ember", Arial, sans-serif;
+
+}
+.signin{
+    margin-top: 27px;
+    height: 37px;
+    width: 265px;
+    border-radius: 20px;
+    background-color: #ffd814;
+    border: 0px;
+    font-size: 17px;
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+.signin:hover{
+    background-color: #fbd30e;
+}
+.bottom-signin{
+    margin: 5px;
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 11px;
+}
+.signlink{
+    color: #2162a1;
+}
+.signlink:hover{
+    color: #1e568e;
+}
+.linerulebottom{
+    border-top: 1px solid #DDD;
+    margin-top: 27px;
+    margin-bottom: 0px;
+    padding-bottom: 33px;
+}
+.back{
+    margin: 0px;
+    width: 100%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-align: center;
+    color: white;
+    background-color: #37475a;
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 15px;
+}
+.back:hover{
+    background-color: #485b72;
+    cursor: pointer;
+}
+.credits{
+    padding-top: 50px;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer-head{
+    color: white;
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-weight: bold;
+
+}
+.footer-text{
+    text-decoration: none;
+    color: #DDD;
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 190%;
+}
+.footer-text:hover{
+    text-decoration: underline;
+}
+.country{
+    width: 100%;
+    height: 175px;
+    background-color: #232f3e;
+    text-align: center;
+}
+.footer-button{
+    background-color: #232f3e;
+    width: 106px;
+    border: 1px solid #848688;
+    font-family: Amazon Ember, Arial, sans-serif;
+    border-radius: 4px;
+    color: #ebebeb;
+}
+.footer-button:hover{
+    cursor: pointer;
+}
+.footer-img{
+    height: 33px;
+    width: 95px;
+}
+.footer-in-img{
+    width: 35px;
+    padding: 2px;
+    padding-top: 6px;
+    padding-left: 10px;
+    float: left;
+}
+.emblam{
+    padding-top: 59px;
+    float: left;
+    margin-left: 33em;
+}
+.button1{
+    float: left;
+    padding-top: 49px;
+    margin-left: 92px;
+}
+.button2{
+    float: left;
+    margin-left: 37px;
+    padding-top: 49px;
+}
+.button3{
+    float: left;
+    margin-left: 37px;
+    padding-top: 49px;
+}
+
+.text-in-button{
+    margin: 0px;
+    padding-top: 14px;
+    padding-bottom: 6px;
+    font-size: 12px;
+}
+.non-essential{
+    background-color: #131a22;
+    width: 100%;
+    height: 317px;
+}
+span{
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    padding: 0;
+    margin: 0;
+    color: #DDD;
+}
+.non-link{
+    color: #999;
+    text-decoration: none;
+    line-height: 110%;
+    text-align: left;
+    font-size: 12px;
+    font-family: "Amazon Ember", Arial, sans-serif;
+
+}
+.non-link:hover{
+    text-decoration: underline;
+}
+.non-1{
+    width: 100%;
+    height: 81px;
+    column-gap: 76px;
+    padding-left: 231px;
+    padding-top: 30px;
+}
+#primemusic{
+    margin-left: 82px;
+}
+#shopbob{
+    padding-left: 15px;
+}
+#web-ser{
+    padding-right:13px;
+}
+#audio{
+    padding-right: 1px;
+}
+.non-class{
+    float: left;
+    margin-left: 114px;
+}
+.non-2{
+    margin-top: 1px;
+    padding-left: 217px;
+    height: 108px;
+}
+.business{
+    margin-left: 99px;
+}
+.prime{
+    margin-left: 153px;
+}
+.copy-right {
+    margin-top: 70px;
+    font-size: 11px;
+    text-align: center;
+    color: #DDD;
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-weight: 500;
+}
+.copy-link{
+    font-size: 11px;
+    text-decoration: none;
+    color: #DDD;
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+.copy-link:hover{
+    text-decoration: underline;
+}
+
